@@ -2,7 +2,7 @@
 
 ### Table of contents
 Configuration:
-    
+    [ncam.conf](/en/Config/ncam.conf)
     [ncam.conf](en/Config/oscam.conf)
     [ncam.server](en/Config/oscam.server)
     [ncam.user](en/Config/oscam.user)
